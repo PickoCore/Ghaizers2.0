@@ -1,0 +1,23 @@
+{
+  "name": "ghaizers-bedrock",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "test:png": "node scripts/test-png.mjs",
+    "test:insight": "node scripts/test-packinsight.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^3.6.0",
+    "astro": "^4.16.0",
+    "jszip": "3.10.1",
+    "lucide-react": "^0.383.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
